@@ -1,0 +1,7 @@
+Task 1: AI-Powered Code Completion 
+
+In this task, I compared a manually written Python function for sorting a list of dictionaries by a specific key with a version suggested by GitHub Copilot. My manual implementation used the built-in sorted() function with a lambda expression as the key selector, providing a simple and efficient solution. When prompted, Copilot generated a very similar function but added optional parameters for error handling and reverse sorting.
+
+Both implementations achieved the same result with identical time complexity of O(n log n). However, Copilot’s suggestion was slightly more robust, automatically accounting for missing keys and improving readability through clear docstrings. In terms of performance, both ran in nearly the same execution time, but Copilot’s version offered better adaptability for future modifications.
+
+This exercise showed that AI-driven code generation tools like Copilot can significantly accelerate development by producing clean, ready-to-use code and offering best-practice hints. However, the developer’s understanding remains essential — Copilot occasionally over-engineers simple tasks or misinterprets intent. Overall, combining AI-assisted suggestions with human judgment delivers the best balance of efficiency, maintainability, and code clarity.
